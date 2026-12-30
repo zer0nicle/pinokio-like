@@ -131,7 +131,77 @@ h1 {
 .panel h2 {
   margin: 0 0 8px;
   font-size: 1.45rem;
-  line-height: 1.45;
+  line-height: 2;
+}
+
+.prompt-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.prompt-row h2 {
+  flex: 1;
+}
+
+ruby rt {
+  font-size: 0.55em;
+  color: var(--muted);
+}
+
+.levels {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.level {
+  width: 100%;
+  text-align: left;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.level strong {
+  display: block;
+  font-size: 1.25rem;
+}
+
+.level span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.level:hover,
+.level:focus-visible,
+.speak:hover,
+.speak:focus-visible {
+  border-color: #c9a48a;
+  outline: none;
+  background: #fff7ef;
+}
+
+.speak {
+  flex: none;
+  min-height: 48px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .progress,
@@ -158,11 +228,13 @@ h1 {
 .choice {
   width: 100%;
   text-align: left;
+  min-height: 56px;
   padding: 14px 16px;
   border-radius: 16px;
   background: #fff;
   border: 1px solid var(--line);
   color: var(--ink);
+  font-size: 1.15rem;
 }
 
 .choice:hover,
