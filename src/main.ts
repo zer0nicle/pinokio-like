@@ -94,7 +94,7 @@ function renderParts(parts: TextPart[]): string {
   return parts
     .map((part) => {
       if (typeof part === "string") return escapeHtml(part);
-      return `<ruby>${escapeHtml(part.kanji)}<rt>${escapeHtml(part.yomi)}</rt></ruby>`;
+      return `<span class="word">${escapeHtml(part.kanji)}<span class="yomi">（${escapeHtml(part.yomi)}）</span></span>`;
     })
     .join("");
 }
@@ -117,7 +117,7 @@ function renderStart(): void {
       </button>
       <button class="level" type="button" data-level="elementary">
         <strong>しょうがくせい</strong>
-        <span>ふりがなつきの もんだい</span>
+        <span>かんじの よみかたが ある もんだい</span>
       </button>
     </div>
   `;

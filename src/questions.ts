@@ -33,7 +33,7 @@ export const levelCopy: Record<
   elementary: {
     name: "しょうがくせい",
     lead: "正解とちがう答えを選ぶと、鼻がのびます。",
-    startNote: "漢字にはふりがながあります。3つの答えから選んでね。",
+    startNote: "漢字のあとに読み方があります。3つの答えから選んでね。",
     correct: "正解！ 鼻はそのまま。",
     wrong: "ちがうよ。鼻がのびた。",
     resultAllCorrect: "全部正解。鼻はそのままです。",
