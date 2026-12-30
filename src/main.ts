@@ -4,6 +4,8 @@ import {
   levelCopy,
   plainText,
   prepareRound,
+  questionBankSize,
+  ROUND_SIZE,
   type Level,
   type Question,
   type TextPart,
@@ -107,17 +109,17 @@ function renderStart(): void {
   updateMeter();
   updateChrome();
   panel.innerHTML = `
-    <p class="progress">ぜんぶで 10もん</p>
+    <p class="progress">${questionBankSize("kinder")}もんから ${ROUND_SIZE}もん</p>
     <h2>どの レベルで あそぶ？</h2>
     <p class="note">ちがう こたえを えらぶたびに、はなが のびます。せいかいしても はなは ちぢみません。</p>
     <div class="levels">
       <button class="level" type="button" data-level="kinder">
         <strong>ようちえん</strong>
-        <span>ひらがなの かんたんな もんだい</span>
+        <span>${questionBankSize("kinder")}もんから、ひらがなで ${ROUND_SIZE}もん</span>
       </button>
       <button class="level" type="button" data-level="elementary">
         <strong>しょうがくせい</strong>
-        <span>かんじの よみかたが ある もんだい</span>
+        <span>${questionBankSize("elementary")}もんから、よみかたつきで ${ROUND_SIZE}もん</span>
       </button>
     </div>
   `;
